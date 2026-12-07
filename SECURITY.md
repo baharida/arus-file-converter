@@ -11,7 +11,7 @@
 Every official GitHub Release includes a **`SHA256SUMS.txt`** file. Before running an installer, you can verify its integrity in PowerShell:
 
 ```powershell
-Get-FileHash .\Arus.File.Converter_2.4.0_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Arus.File.Converter_2.5.0_x64-setup.exe -Algorithm SHA256
 ```
 
 ## Reporting a Vulnerability

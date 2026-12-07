@@ -2,6 +2,24 @@
 
 All notable releases of **Arus! File Converter** are documented in this file.
 
+## [2.5.0] - 2026-12-07
+
+### Added — 51 Built-In Offline Tools (7 New Pro Tools + Workflow Chaining, Zero Extra Bloat)
+- **Workflow Chaining ("Lanjut Proses →"):** 1-click contextual next-step actions inside the completed Job Modal and Dashboard Latest Result Inspector automatically route your finished output directly into the next logical tool (e.g., *Compress PDF → Protect/Sign/PDF→Images*, *Images → Photo Censor/Compress/OCR/PDF*, *Video → Compress/Audio Extract/Subtitle*, *Office → Compress/PDF*, *EPUB → PDF*, or *Any File → AES-256 Vault / Split / Privacy Clean*).
+- **Image & Screenshot OCR (`image-ocr`):** Paste any screenshot via **`Ctrl+V`** or load images to extract copyable text completely offline via **Windows WinRT OCR** (with Tesseract fallback), plus batch multi-image OCR export directly to `.txt` or editable Word `.docx`.
+- **Office Media Compressor & Extractor (`office-tools`):** Shrink bloated `.docx`, `.pptx`, and `.xlsx` files dramatically by optimizing embedded media without breaking document XML or layout, or extract all embedded photos/media losslessly in 1 click.
+- **Photo Censor & Quick Photo Enhance (`photo-censor`):** Interactively drag blur, pixelate mosaic, or solid black censor boxes over faces, plates, or sensitive numbers with live preview, plus batch Auto-Contrast, Brightness, Contrast, Saturation, Sharpness, and Grayscale corrections.
+- **Duplicate File Finder & Safe Cleaner (`duplicate-finder`):** Ultra-fast 3-stage (**Size → Partial Hash → Full SHA-256**) local folder scan to pinpoint exact byte-for-byte duplicates, inspect total reclaimable disk space, auto-keep oldest/newest originals, and dispose safely to the **Windows Recycle Bin** (`SHFileOperationW` — never permanently deleting without undo).
+- **Audio Studio Pro (`audio-studio`):** Seamlessly merge mixed-format audio clips (`MP3`, `WAV`, `FLAC`, `M4A`, `OGG`, `OPUS`) with optional loudness normalization, or apply ringtone/BGM **Fade-In / Fade-Out**, automatic **Silence Removal** (`silenceremove`), `0.5×–2.5×` speed control, trim, and broadcast loudnorm via bundled FFmpeg.
+- **E-Book Converter (`ebook-convert`):** Convert `EPUB` books into clean paginated `PDF`, `TXT`, or `HTML` following the OPF spine order, or package `.md`, `.docx`, `.html`, and `.txt` manuscripts into standards-compliant **EPUB 3** files with custom title & author metadata.
+- **AES-256-GCM File Vault & Large File Splitter (`vault-splitter`):** Encrypt any file into a tamper-evident chunked `.arusvault` (**AES-256-GCM + PBKDF2-HMAC-SHA256**), decrypt back to original filenames, and split/rejoin oversized files into `.part001` chunks verified by an automatic `.arusparts.json` **SHA-256** manifest.
+
+### Improved
+- **Expanded Windows Explorer Context Menu:** Now registers **36 supported file extensions** (adding `.epub` and `.arusvault`) in per-user `HKCU` with zero Administrator privileges.
+- **Zero Extra Dependency Bloat:** All 7 new offline tools were engineered using native Windows WinRT/Shell APIs, Python standard library, bundled FFmpeg, and already-included permissive libraries — keeping the full offline installer lean and fast.
+
+---
+
 ## [2.4.0] - 2026-12-07
 
 ### Added — 44 Built-In Offline Tools (8 New Pro Tools + Watch Folder Automation)
