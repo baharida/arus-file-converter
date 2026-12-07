@@ -6,13 +6,13 @@
   <a href="https://github.com/baharida/arus-file-converter/releases/latest"><img src="https://img.shields.io/github/v/release/baharida/arus-file-converter?style=flat-square&color=0284C7&label=Latest%20Release" alt="Latest Release" /></a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-1D4ED8?style=flat-square" alt="Windows 10/11 x64" />
   <img src="https://img.shields.io/badge/Privacy-100%25%20Offline-059669?style=flat-square" alt="100% Offline" />
-  <img src="https://img.shields.io/badge/Tools-26%20Built--in-0EA5E9?style=flat-square" alt="26 Built-in Offline Tools" />
+  <img src="https://img.shields.io/badge/Tools-36%20Built--in-0EA5E9?style=flat-square" alt="36 Built-in Offline Tools" />
   <img src="https://img.shields.io/badge/Language-EN%20%2F%20ID-334155?style=flat-square" alt="Bilingual English and Indonesian" />
   <a href="https://github.com/baharida/arus-file-converter/releases/latest"><img src="https://img.shields.io/github/downloads/baharida/arus-file-converter/total?style=flat-square&color=2563EB&label=Downloads" alt="Total Downloads" /></a>
 </p>
 
 <p align="center">
-  <strong>Arus! File Converter</strong> is a fast, clean, 100% offline file conversion and compression workbench for Windows (64-bit) powered by a lightweight <strong>Rust (Tauri v2)</strong> native desktop shell and a self-contained local processing engine with <strong>bundled FFmpeg</strong> — covering <strong>PDF, Microsoft Office, OCR, Images, Audio, and Video</strong> with zero cloud uploads and zero subscriptions.
+  <strong>Arus! File Converter</strong> is a fast, clean, 100% offline file conversion, compression, and utility workbench for Windows (64-bit) powered by a lightweight <strong>Rust (Tauri v2)</strong> native desktop shell and a self-contained local processing engine with <strong>bundled FFmpeg</strong> — covering <strong>PDF, Microsoft Office, OCR, iPhone HEIC/Photos, Audio, Video, Subtitles, Data/Excel, SVG, AES-256 Archives, Privacy/Hash Audit, and QR Codes</strong> with zero cloud uploads and zero subscriptions.
 </p>
 
 <p align="center">
@@ -29,29 +29,32 @@ Built with a crisp native Windows 11 desktop workbench featuring seamless **Ligh
 
 ### Light Mode (Compact Grid View)
 <p align="center">
-  <img src="assets/preview-light.png" alt="Arus! File Converter - Light Mode" width="100%" />
+  <img src="assets/preview-light.png" alt="Arus! File Converter v2.2 - Light Mode" width="100%" />
 </p>
 
 ### Dark Mode (Detailed Table View)
 <p align="center">
-  <img src="assets/preview-dark.png" alt="Arus! File Converter - Dark Mode" width="100%" />
+  <img src="assets/preview-dark.png" alt="Arus! File Converter v2.2 - Dark Mode" width="100%" />
 </p>
 
 ---
 
-## Key Capabilities (26 Built-In Offline Tools)
+## Key Capabilities (36 Built-In Offline Tools)
 
-### 1. Photo, Audio & Video Multimedia Suite (All-in-One Bundled FFmpeg)
+### 1. Photo, Audio, Video & Subtitle Multimedia Suite (8 Tools — Bundled FFmpeg)
 
 | Tool | Description |
 |---|---|
-| **Convert Images** | Batch convert between `PNG`, `JPG`, `WebP`, `BMP`, `TIFF`, `ICO`, `GIF`, `HEIC`, and `AVIF` with EXIF auto-orientation, smart resizing, and clean alpha flattening. |
-| **Compress Photos + Live Before/After Slider** | Reduce photo sizes with quality presets or **Exact Target KB** binary search (e.g., `≤ 200 KB` for portals/e-KYC), complete with a **live interactive Before/After comparison slider** and technical specs (`MP`, resolution, color mode). |
-| **Convert & Extract Audio** | Batch transcode `MP3`, `WAV`, `FLAC`, `AAC/M4A`, `OGG`, and `Opus` (`64k`–`320k`) with optional loudness normalization, or rip crisp audio tracks directly from any video. |
-| **Convert Video, Lossless Remux & GIF** | Transcode between `MP4 (H.264/H.265)`, `MKV`, `MOV`, `WebM`, `AVI`, perform instant **Lossless Remux (`-c copy`)**, trim clips, or render palette-optimized **Animated GIFs**. |
-| **Compress Video + Target MB** | Shrink heavy videos with smart CRF presets (**WhatsApp**, **Social Media**, **Compact**, **Balanced**) or **2-Pass Exact Target MB** (`8 MB`, `15 MB`, `25 MB`, `50 MB`, or custom) with full codec/FPS/bitrate inspection. |
+| **Convert Images (inc. iPhone HEIC)** | Batch convert `PNG`, `JPG`, `WebP`, **native iPhone `HEIC/HEIF`**, `AVIF`, `BMP`, `TIFF`, `ICO`, and `GIF` with EXIF auto-orientation, smart resizing, and alpha flattening. |
+| **Compress Photos + Live Before/After Slider** | Shrink photos with presets or **Exact Target KB** search (e.g., `≤ 200 KB` for portals/e-KYC), complete with an **interactive Before/After slider** and technical specs. |
+| **Photo Watermark & Aspect Ratio Studio** | Batch stamp text or PNG logo watermarks and automatically frame/crop/blur-pad photos to `1:1`, `4:5`, `9:16`, or `16:9` for marketplaces and social media. |
+| **Convert & Extract Audio** | Batch transcode `MP3`, `WAV`, `FLAC`, `AAC/M4A`, `OGG`, and `Opus` (`64k`–`320k`) with optional loudness normalization, or extract crisp audio tracks from any video. |
+| **Convert Video, Lossless Remux & GIF** | Transcode `MP4 (H.264/H.265)`, `MKV`, `MOV`, `WebM`, `AVI`, perform instant **Lossless Remux (`-c copy`)**, trim clips, or render palette-optimized **Animated GIFs**. |
+| **Compress Video + Target MB** | Shrink heavy videos with smart CRF presets (**WhatsApp**, **Social Media**, **Compact**) or **2-Pass Exact Target MB** (`8 MB`, `15 MB`, `25 MB`, `50 MB`, or custom). |
+| **Video Merge, Audio Dub & Audio Trim** | Merge multiple videos losslessly (or auto-normalize), replace/mix/mute video audio tracks, and trim or denoise/normalize voice recordings. |
+| **Subtitle Studio (Hardsub / Softsub)** | Burn Hardsubs or mux lossless Softsubs into video, extract embedded subtitles from MKV/MP4, and convert or time-shift `SRT ↔ VTT ↔ TXT`. |
 
-### 2. PDF Organization, Editing & Security (11 Tools)
+### 2. PDF Organization, Editing, Redaction & Security (13 Tools)
 
 | Tool | Description |
 |---|---|
@@ -59,28 +62,38 @@ Built with a crisp native Windows 11 desktop workbench featuring seamless **Ligh
 | **Organize & Rotate Pages** | Visual page reordering, 90°/180°/270° rotation, duplication, and selective page deletion. |
 | **Compress & Repair PDF** | Shrink single or batch PDFs locally (**Lossless**, **Balanced**, **Extreme**) with before/after savings metrics, or recover structurally corrupted PDFs. |
 | **Watermark, Page Numbers & Visual Sign** | Stamp custom text/logo watermarks, flexible page numbering, or handwritten/PNG signatures onto exact page coordinates. |
-| **Crop & Metadata Cleaner** | Trim page margins visually and strip hidden author/producer metadata for privacy. |
-| **Protect & Unlock PDF** | Encrypt sensitive PDFs with strong **AES-256** passwords and permission locks, or remove passwords from authorized files. |
+| **PDF Redact / Permanent Censor** | Draw visual censor boxes or auto-redact keywords — burns affected pages to raster so underlying confidential text is permanently destroyed and cannot be copied. |
+| **Crop, Metadata, Protect & Unlock PDF** | Trim page margins, strip document metadata, encrypt with **AES-256** passwords & permissions, or unlock authorized PDFs. |
 
-### 3. Office, Web & Offline OCR Conversions (9 Tools)
+### 3. Document, Office, Scanner & Offline OCR Conversions (10 Tools)
 
 | Tool | Description |
 |---|---|
-| **Images ↔ PDF** | Pack `JPG`, `PNG`, `WebP`, `BMP`, and `TIFF` into crisp multi-page PDFs (A4/Letter/Fit), or export PDF pages to high-DPI images (up to 300 DPI). |
-| **Word / Excel / PowerPoint → PDF** | Accurate local batch conversion of `.docx`, `.xlsx`, and `.pptx` via your local Microsoft Office or LibreOffice bridge — completely offline. |
+| **Images → PDF + Document Scanner** | Pack `JPG`, `PNG`, `WebP`, and **iPhone `HEIC`** photos into A4/Letter PDFs with built-in **Clean Scan** & **Black-and-White** document filters. |
+| **PDF → Images & Extract Embedded Images** | Render PDF pages to high-DPI PNG/JPG (up to 300 DPI) **or** extract original embedded raster photos directly from PDF at native lossless quality. |
+| **Word / Excel / PowerPoint → PDF** | Accurate local batch conversion of `.docx`, `.xlsx`, and `.pptx` via Microsoft Office or LibreOffice bridge — completely offline. |
 | **PDF → Word, Excel, PowerPoint & Text** | Extract editable `.docx`, structured `.xlsx` tables, slide decks (`.pptx`), or clean `.txt` with instant clipboard preview. |
-| **HTML & Markdown → PDF** | Render `.html` and `.md` documents into clean, print-ready PDFs via local headless Chromium/Edge rendering. |
-| **OCR Searchable PDF** | Turn scanned PDFs into selectable, searchable documents using **Windows Built-in WinRT OCR** or local Tesseract OCR. |
+| **HTML / Markdown → PDF & Offline OCR** | Render `.html`/`.md` into print-ready PDFs via local headless Edge/Chromium, and turn scanned PDFs into searchable text via **Windows WinRT OCR** or Tesseract. |
+
+### 4. Pro Offline Utilities & Data Studio (5 Tools — New in v2.2)
+
+| Tool | Description |
+|---|---|
+| **Power Batch File Rename** | Bulk rename any files with prefix/suffix, find & replace, case/slug formatting, padded numbering, live Before→After collision checks, and safe atomic renaming. |
+| **Data & Vector Studio (`CSV/XLSX/JSON/SVG`)** | Convert `CSV ↔ Excel (.xlsx) ↔ JSON`, merge multiple Excel/CSV spreadsheets into 1 sheet or multi-sheet workbooks, and render `SVG → PNG/JPG/WebP/ICO`. |
+| **Archive & AES-256 ZIP Tools** | Pack files into standard or **AES-256 password-encrypted `.zip`** archives, and safely extract `.zip` / `.tar.gz` with built-in Zip-Slip protection. |
+| **Privacy Cleaner & Checksum Inspector** | Audit hidden EXIF/GPS, PDF XMP, Office author tags, and FFmpeg tags; verify **SHA-256 / MD5** hashes; and strip metadata in batch with 1 click. |
+| **Offline QR Code Generator** | Generate URL/Text, Wi-Fi Auto-Connect, or batch QR codes with live preview, custom colors, optional center logo overlay, and `PNG`/`JPG`/`SVG` export. |
 
 ---
 
 ## Pro Desktop Workflow Highlights
 
-- **Non-Blocking Job Queue + Windows Taskbar Progress:** Minimize long video encodes to the background queue drawer and keep working while progress animates live on the Status Bar and Windows Taskbar icon.
+- **Non-Blocking Job Queue + Windows Taskbar Progress:** Minimize long encodes to the background queue drawer while live progress animates on the Status Bar and Windows Taskbar icon.
 - **1-Click Quick Presets:** Jump straight into popular recipes (*WhatsApp Video ≤ 15 MB*, *Portal / ID Photo ≤ 200 KB*, *Email-Ready PDF*, *Podcast Audio MP3 128k*, *Fast WebP 82%*).
-- **Instant Copy File to Clipboard:** Copy any converted/compressed output file directly to the Windows Clipboard so you can `Ctrl+V` straight into WhatsApp Desktop, Telegram, Discord, or Word.
-- **Default Output Folder & Auto-Timestamp Policy:** Configure once in Settings to save alongside originals or into a dedicated central folder, with optional `_YYYYMMDD-HHMM` anti-overwrite timestamps.
-- **1-Click Windows Explorer Context Menu:** Toggle **"Buka di Arus! File Converter"** for 26 supported extensions in per-user `HKCU` registry — no Administrator rights required.
+- **Instant Copy File to Clipboard:** Copy any finished output file straight to the Windows Clipboard for instant `Ctrl+V` pasting into WhatsApp Desktop, Telegram, Discord, or Word.
+- **Default Output Folder & Auto-Timestamp Policy:** Configure once in Settings to save alongside originals or into a central folder, with optional `_YYYYMMDD-HHMM` anti-overwrite timestamps.
+- **1-Click Windows Explorer Context Menu:** Toggle **"Buka di Arus! File Converter"** for **34 supported extensions** in per-user `HKCU` registry — no Administrator rights required.
 - **Keyboard-First Productivity:** Command Palette (`Ctrl+K`), Quick File Picker (`Ctrl+O`), Job History (`Ctrl+H`), Feature Guide (`F1`), pinned favorite tools (`★`), and bilingual **English / Indonesian** UI.
 
 ---
@@ -88,9 +101,9 @@ Built with a crisp native Windows 11 desktop workbench featuring seamless **Ligh
 ## Installation
 
 1. Visit the **[Latest Release](https://github.com/baharida/arus-file-converter/releases/latest)** page.
-2. Choose your preferred **Full Offline Installer** (everything including FFmpeg is bundled inside):
-   - **`Arus.File.Converter_2.1.0_x64-setup.exe` (Recommended — NSIS Installer, ~71 MB):** Fast, compact per-user installer with custom Arus! branding — requires no Administrator privileges.
-   - **`Arus.File.Converter_2.1.0_x64_en-US.msi` (MSI Enterprise Package, ~95 MB):** Standard Windows Installer package for IT / Group Policy / silent deployment.
+2. Choose your preferred **Full Offline Installer** (everything including FFmpeg & HEIC codec is bundled inside):
+   - **`Arus.File.Converter_2.2.0_x64-setup.exe` (Recommended — NSIS Installer, ~78 MB):** Fast, compact per-user installer with custom Arus! branding — requires no Administrator privileges and upgrades older versions seamlessly in place.
+   - **`Arus.File.Converter_2.2.0_x64_en-US.msi` (MSI Enterprise Package, ~105 MB):** Standard Windows Installer package for IT / Group Policy / silent deployment.
 3. Run the installer and launch **Arus! File Converter**.
 
 > **Windows SmartScreen Note:** If Windows displays *"Windows protected your PC"* when opening the installer, click **More info** → **Run anyway**. This notice appears for independently published freeware without a paid Extended Validation (EV) code-signing certificate. Every release includes **`SHA256SUMS.txt`** so you can verify file integrity before installing.

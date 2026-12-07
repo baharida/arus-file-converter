@@ -2,6 +2,25 @@
 
 All notable releases of **Arus! File Converter** are documented in this file.
 
+## [2.2.0] - 2026-12-07
+
+### Added — 36 Built-In Offline Tools (10 New Pro Utilities + Native iPhone HEIC + Document Scanner)
+- **Full Native iPhone `.HEIC` / `.HEIF` Support:** Seamlessly inspect, batch convert, compress, watermark, and bundle iPhone photos into PDFs completely offline — zero Windows codec extensions needed.
+- **Document Scanner Filter in *Images → PDF*:** Clean smartphone photos of receipts, IDs, and paper documents with **Clean Scan** (white-background contrast boost) or crisp **Black & White** document enhancement.
+- **PDF Redact / Permanent Censor (`pdf-redact`):** Visually draw black censor boxes on any PDF page and/or auto-redact sensitive keywords, burning affected pages to high-DPI raster so underlying confidential text is permanently destroyed and cannot be copy-pasted.
+- **Extract Native Images from PDF (`pdf-extract-images`):** Pull original embedded raster images (`JPG`/`PNG`) from PDFs at native quality without re-rendering pages.
+- **Photo Watermark & Aspect Ratio Studio (`image-studio`):** Batch stamp custom text or PNG logo watermarks and frame/crop/blur-pad photos to `1:1`, `4:5`, `9:16`, or `16:9` for marketplaces and social media.
+- **Video Merge, Audio Dub & Audio Cleanup (`media-studio`):** Losslessly merge multiple videos (or auto-normalize mixed codecs), replace/mix/mute video audio tracks, and trim/denoise/normalize voice recordings.
+- **Subtitle Studio (`subtitle-studio`):** Burn Hardsubs or mux lossless Softsubs into videos, extract embedded subtitle tracks from MKV/MP4, and convert or time-shift `SRT ↔ VTT ↔ TXT` subtitles.
+- **Power Batch File Rename (`batch-rename`):** Bulk rename any files with prefix/suffix, find & replace, case/slug formatting, padded numbering, live Before→After collision preview, and safe two-phase atomic renaming.
+- **Data & Vector Studio (`data-convert`):** Convert `CSV ↔ Excel (.xlsx) ↔ JSON`, merge multiple Excel/CSV files (stacked into 1 sheet or multi-sheet workbook), and rasterize `SVG → PNG/JPG/WebP/ICO` at custom resolutions.
+- **Archive & AES-256 ZIP Tools (`archive-tools`):** Create password-protected **AES-256** `.zip` archives with adjustable compression levels, and extract `.zip`/`.tar.gz` archives with built-in Zip-Slip path traversal protection.
+- **Privacy Cleaner & Checksum Inspector (`privacy-cleaner`):** Inspect hidden EXIF/GPS, PDF XMP/Author, Office `core.xml`, and FFmpeg media tags, compute & verify **SHA-256 / MD5** hashes, and batch-clean metadata in 1 click.
+- **Offline QR Code Generator (`qr-generator`):** Generate URL/Text, Wi-Fi Auto-Connect, or batch QR codes with custom colors, optional center logo overlay, live preview, and `PNG`/`JPG`/`SVG` export.
+- **Expanded Windows Explorer Context Menu:** Now registers 34 supported file extensions (including `.heic`, `.heif`, `.svg`, `.csv`, `.json`, `.zip`, `.srt`, `.vtt`) in per-user `HKCU` with zero Administrator privileges.
+
+---
+
 ## [2.1.0] - 2026-12-07
 
 ### Added — Pro Native Windows 11 Workbench & Productivity Suite
