@@ -89,6 +89,7 @@ Built with a crisp native Windows 11 desktop workbench featuring seamless **Ligh
 
 ## Pro Desktop Workflow Highlights
 
+- **1-Click SHA-256 Verified In-App Auto-Updater (New in v2.3):** Update directly inside **Help → Check for Updates (In-App)** or **Settings** — streams official installers from GitHub Releases with live progress & cancel support, strictly verifies `SHA256SUMS.txt`, upgrades silently in place, and relaunches automatically. (Startup auto-check is strictly **OFF** by default.)
 - **Non-Blocking Job Queue + Windows Taskbar Progress:** Minimize long encodes to the background queue drawer while live progress animates on the Status Bar and Windows Taskbar icon.
 - **1-Click Quick Presets:** Jump straight into popular recipes (*WhatsApp Video ≤ 15 MB*, *Portal / ID Photo ≤ 200 KB*, *Email-Ready PDF*, *Podcast Audio MP3 128k*, *Fast WebP 82%*).
 - **Instant Copy File to Clipboard:** Copy any finished output file straight to the Windows Clipboard for instant `Ctrl+V` pasting into WhatsApp Desktop, Telegram, Discord, or Word.
@@ -102,8 +103,8 @@ Built with a crisp native Windows 11 desktop workbench featuring seamless **Ligh
 
 1. Visit the **[Latest Release](https://github.com/baharida/arus-file-converter/releases/latest)** page.
 2. Choose your preferred **Full Offline Installer** (everything including FFmpeg & HEIC codec is bundled inside):
-   - **`Arus.File.Converter_2.2.0_x64-setup.exe` (Recommended — NSIS Installer, ~78 MB):** Fast, compact per-user installer with custom Arus! branding — requires no Administrator privileges and upgrades older versions seamlessly in place.
-   - **`Arus.File.Converter_2.2.0_x64_en-US.msi` (MSI Enterprise Package, ~105 MB):** Standard Windows Installer package for IT / Group Policy / silent deployment.
+   - **`Arus.File.Converter_2.3.0_x64-setup.exe` (Recommended — NSIS Installer, ~78 MB):** Fast, compact per-user installer with custom Arus! branding — requires no Administrator privileges, upgrades older versions seamlessly in place, and supports future **1-click in-app auto-updates**.
+   - **`Arus.File.Converter_2.3.0_x64_en-US.msi` (MSI Enterprise Package, ~106 MB):** Standard Windows Installer package for IT / Group Policy / silent deployment.
 3. Run the installer and launch **Arus! File Converter**.
 
 > **Windows SmartScreen Note:** If Windows displays *"Windows protected your PC"* when opening the installer, click **More info** → **Run anyway**. This notice appears for independently published freeware without a paid Extended Validation (EV) code-signing certificate. Every release includes **`SHA256SUMS.txt`** so you can verify file integrity before installing.

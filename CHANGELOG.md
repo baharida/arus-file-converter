@@ -2,6 +2,21 @@
 
 All notable releases of **Arus! File Converter** are documented in this file.
 
+## [2.3.0] - 2026-12-07
+
+### Added — 1-Click SHA-256 Verified In-App Auto-Updater
+- **Native Rust In-App Updater:** Update **Arus! File Converter** directly inside the app via **Help → Check for Updates (In-App)** or **Settings** — no browser downloads and no manual installer clicking required.
+- **Strict Cryptographic Verification:** Streams official installers exclusively from `https://github.com/baharida/arus-file-converter/releases/download/`, fetches `SHA256SUMS.txt` from the matching release, and verifies the 64-character **SHA-256** digest in Rust before launching installation.
+- **Live Progress, Cancel & Seamless Auto-Relaunch:** Real-time download progress (`%`, `MB/MB`, `MB/s`), Windows Taskbar progress sync, instant cancellation, clean local engine shutdown, passive in-place NSIS upgrade (`/P /R /UPDATE` preserving settings & pinned tools), automatic app relaunch, and automatic temp cleanup on next startup.
+- **In-App Release Notes Viewer & Opt-In Startup Check:** Preview full *What's New* release notes before updating, plus an optional **Check for updates on launch** toggle in Settings (strictly **OFF** by default to preserve 100% offline zero-network behavior).
+- **Status Bar Update Pill:** Subtly surfaces an `Update vX.Y.Z` button right on the bottom Status Bar whenever a new release is detected or downloading.
+
+### Fixed
+- **Dynamic Runtime App Version:** UI version badges and update checks now read the exact compiled Rust binary version dynamically via `get_app_version`.
+- **Settings Tool Count Copy:** Updated the Default Output Folder note in Settings to accurately reference all 36 built-in offline tools.
+
+---
+
 ## [2.2.0] - 2026-12-07
 
 ### Added — 36 Built-In Offline Tools (10 New Pro Utilities + Native iPhone HEIC + Document Scanner)
