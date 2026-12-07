@@ -2,6 +2,23 @@
 
 All notable releases of **Arus! File Converter** are documented in this file.
 
+## [2.4.0] - 2026-12-07
+
+### Added — 44 Built-In Offline Tools (8 New Pro Tools + Watch Folder Automation)
+- **Automatic Watch Folder (`watch-folder`):** Monitor local folders in real time — newly dropped files are automatically converted/compressed in the background (with copy-completion stability checks) into a clean output subfolder using 8 built-in presets (*Photos → WebP*, *Compress ≤ 200 KB*, *HEIC → JPG*, *WhatsApp Video ≤ 15 MB*, *Media → MP3*, *Compress PDF*, *Strip EXIF/GPS Metadata*, *Office → PDF*) with live activity logs.
+- **Compare 2 PDFs (`pdf-compare`):** Compare two PDF revisions offline with highlighted red visual pixel diffs, side-by-side comparison, line-by-line text diffs, and full visual diff PDF report export.
+- **PDF N-Up Handout, Booklet & Page Size Standardizer (`pdf-nup`):** Vector-preserving (`Form XObject`) imposition for 2/4/6/9-up handouts, duplex saddle-stitch Booklets, and page size standardization to **A4, F4/Folio, Letter, Legal, or A3**.
+- **Flatten PDF Forms & Annotations (`pdf-flatten`):** Permanently bake interactive form fields, comments, stamps, and signatures into non-editable flat PDFs in batch mode with optional metadata stripping.
+- **ID Photo & 4R/A4 Print Sheet Studio (`photo-id-studio`):** Precision framing for `2×3`, `3×4`, `4×6`, `3.5×4.5` (Passport), and `5×5` (Visa), smart solid-backdrop replacement (Official Red `#DB1514`, Blue `#0090FF`, White), single portal export (`≤ 200 KB`), or automatic 300 DPI **4R / A4 print sheets** with cut guides.
+- **Long Screenshot Stitcher & Photo Collage Grid (`image-stitch`):** Seamlessly stitch screenshots vertically or horizontally, or compose crisp `2×2`–`5×5` grid collages with custom spacing, padding, rounded corners, and background colors.
+- **Offline QR / QRIS / Barcode Scanner & Product Barcode Generator (`barcode-studio`):** Decode QR, Indonesian QRIS (with merchant name extraction), EAN-13, Code 128, UPC, PDF417, and DataMatrix directly from files or instant **`Ctrl+V` clipboard screenshots** (`zxing-cpp`), plus generate single/batch `Code128`, `EAN-13`, `EAN-8`, `UPC-A`, `Code39`, and `ISBN-13` labels in `PNG`/`JPG`/`SVG`.
+- **Video Quick Editor & Frame Grabber (`video-editor`):** Rotate/flip sideways videos, adjust `0.25×–4×` speed with synchronized audio tempo, multi-clip trim, grab HD frames, or render timestamped **Thumbnail Contact Sheets**.
+
+### Improved
+- **Razor-Sharp HiDPI 2× Installer Wizard Graphics:** Redesigned `nsis-sidebar.bmp` (`328×628`), `nsis-header.bmp` (`300×114`), and WiX MSI wizard bitmaps using 4× supersampled rendering with timeless Arus! branding (eliminating blurry scaling on Windows 11 125%–200% DPI screens and removing stale version text).
+
+---
+
 ## [2.3.0] - 2026-12-07
 
 ### Added — 1-Click SHA-256 Verified In-App Auto-Updater
