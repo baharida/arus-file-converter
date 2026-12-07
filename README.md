@@ -71,8 +71,8 @@
 
 1. Visit the **[Latest Release](https://github.com/baharida/arus-file-converter/releases/latest)** page.
 2. Choose your preferred **Full Offline Installer** (everything including FFmpeg is bundled inside):
-   - **`Arus! File Converter_2.0.0_x64-setup.exe` (Recommended — NSIS Installer, ~71 MB):** Fastest, smallest download, installs cleanly per-user without requiring Administrator privileges.
-   - **`Arus! File Converter_2.0.0_x64_en-US.msi` (MSI Enterprise Package, ~95 MB):** Standard Windows Installer package for IT / Group Policy / silent deployment.
+   - **`Arus.File.Converter_2.0.0_x64-setup.exe` (Recommended — NSIS Installer, ~71 MB):** Fastest, smallest download, installs cleanly per-user without requiring Administrator privileges.
+   - **`Arus.File.Converter_2.0.0_x64_en-US.msi` (MSI Enterprise Package, ~95 MB):** Standard Windows Installer package for IT / Group Policy / silent deployment.
 3. Run the installer and launch **Arus! File Converter**.
 
 > **Windows SmartScreen Note:** If Windows displays *"Windows protected your PC"* when opening the installer, click **More info** → **Run anyway**. This notice appears for independently published freeware without a paid Extended Validation (EV) code-signing certificate. Every release includes **`SHA256SUMS.txt`** so you can verify file integrity before installing.
