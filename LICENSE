@@ -1,0 +1,28 @@
+Proprietary Freeware License — Arus! File Converter
+
+Copyright (c) 2026 baharida. All Rights Reserved.
+
+1. GRANT OF LICENSE
+   You are granted a free, non-exclusive, non-transferable license to download,
+   install, and use the official compiled Windows installers of "Arus! File
+   Converter" for personal, educational, and commercial end-use.
+
+2. RESTRICTIONS
+   Arus! File Converter is closed-source proprietary software. You may NOT:
+   - Reverse engineer, decompile, disassemble, or attempt to extract the source
+     code of the application or its local processing engine;
+   - Modify, repackage, rebrand, or redistribute the installers or binaries
+     under a different name or bundled with third-party installers/adware;
+   - Sell, rent, lease, or sublicense the software.
+
+3. THIRD-PARTY COMPONENTS
+   Official releases bundle independent open-source utilities (such as FFmpeg
+   invoked strictly as an external command-line tool) and permissively licensed
+   libraries. See THIRD_PARTY_NOTICES.md for applicable attributions and terms.
+
+4. DISCLAIMER OF WARRANTY
+   THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE
+   USE OF THIS SOFTWARE.

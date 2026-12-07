@@ -1,0 +1,83 @@
+# ==============================================================================
+# CLOSED-SOURCE ANTI-LEAK GUARDRAIL (.gitignore)
+# This repository is strictly for public documentation, brand assets, and
+# GitHub Releases / issue tracking. Source code MUST NEVER be committed here.
+# ==============================================================================
+
+# Block all source code file types
+*.py
+*.pyc
+*.pyo
+*.pyd
+*.rs
+*.ts
+*.tsx
+*.js
+*.jsx
+*.mjs
+*.cjs
+*.css
+*.scss
+*.html
+*.json
+*.toml
+*.lock
+*.spec
+*.ps1
+*.bat
+*.cmd
+*.sh
+*.c
+*.cpp
+*.h
+*.hpp
+*.cs
+*.xaml
+*.iss
+
+# Block secrets, certificates, and environment files
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*.crt
+*.cer
+*.secret
+secrets/
+
+# Block binaries, installers, and archives (upload installers via GitHub Releases only)
+*.exe
+*.msi
+*.dll
+*.so
+*.dylib
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.dmg
+*.appimage
+
+# Block project directories & raw working files
+engine/
+frontend/
+desktop/
+scripts/
+release/
+dist/
+build/
+target/
+node_modules/
+.venv/
+__pycache__/
+assets/raw/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
